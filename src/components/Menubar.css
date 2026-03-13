@@ -1,0 +1,34 @@
+.menubar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: var(--code-bg, #f4f3ec);
+  border-bottom: 1px solid var(--border, #e5e4e7);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.menubar h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.menubar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.menubar ul li a {
+  text-decoration: none;
+  color: var(--text-h, #08060d);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.menubar ul li a:hover {
+  color: var(--accent, #aa3bff);
+}
